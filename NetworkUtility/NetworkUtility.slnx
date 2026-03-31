@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="NetworkUtility.Tests/NetworkUtility.Tests.csproj" />
+  <Project Path="NetworkUtility/NetworkUtility.csproj" />
+</Solution>

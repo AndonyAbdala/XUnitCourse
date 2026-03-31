@@ -1,0 +1,36 @@
+## --- Visual Studio ---
+## Archivos de usuario y caché del IDE
+.vs/
+[Bb]in/
+[Oo]bj/
+*.user
+*.userosscache
+*.sln.docstates
+
+## --- Paquetes NuGet ---
+## No se suben porque se restauran automáticamente al compilar
+*.nupkg
+**/packages/*
+!**/packages/build/
+
+## --- Resultados de Pruebas (Unit Testing) ---
+## Archivos generados por frameworks como MSTest, NUnit o xUnit
+TestResults/
+*.trx
+*.screenshot
+*.sequenced
+
+## --- Archivos de Compilación de Roslyn ---
+*.sublime-project
+*.sublime-workspace
+.vscode/
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+## --- Otros (SO y temporales) ---
+.DS_Store
+Thumbs.db
+*.swp
+*.bak
